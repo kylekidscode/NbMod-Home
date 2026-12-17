@@ -64,7 +64,7 @@ export default {
     /**
      * PenguinMod's home page
      */
-    home: "https://penguinmod.com/",
+    home: "https://neublamod.com/",
 
     /**
      * PenguinMod's packager page
